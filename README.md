@@ -1,5 +1,8 @@
 ## Projects
 
+## Desktop App
+https://github.com/ironpark/gvx-desktop
+
 ## Tools
 - https://github.com/ironpark/zapp
 - https://github.com/ironpark/macc
