@@ -1,9 +1,11 @@
 ## Projects
 
 ## Desktop App
-https://github.com/ironpark/gvx-desktop
-https://github.com/ironpark/mako
+- https://github.com/ironpark/gvx-desktop
+- https://github.com/ironpark/mako
+
 ## Tools
+- https://github.com/ironpark/ggrep
 - https://github.com/ironpark/zapp
 - https://github.com/ironpark/macc
 - https://github.com/ironpark/runby
